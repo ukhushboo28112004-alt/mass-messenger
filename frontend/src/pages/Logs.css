@@ -1,0 +1,90 @@
+
+/* Force the container to take up the whole screen */
+.logs-full-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.logs-header-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* THE BOX: This makes it look interactive and high-tech */
+.table-wrapper {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  background: rgba(10, 20, 30, 0.9);
+  border: 2px solid #00f2ff44;
+  border-radius: 15px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.enlarged-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Keeps columns steady */
+}
+
+/* ENLARGED HEADERS */
+.enlarged-table th {
+  padding: 30px 20px;
+  background: rgba(0, 242, 255, 0.15);
+  color: #00f2ff;
+  text-align: left;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #00f2ff;
+}
+
+/* ENLARGED INTERACTIVE ROWS */
+.enlarged-table td {
+  padding: 30px 20px; /* This makes the boxes huge */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e0e0e0;
+  font-size: 1.1rem;
+  transition: background 0.3s ease;
+}
+
+.interactive-row:hover {
+  background: rgba(0, 242, 255, 0.08); /* Glows when you hover */
+  cursor: pointer;
+}
+
+.message-preview {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Keeps long messages neat */
+}
+
+.status-success {
+  color: #00ff88;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+/* BIG BADGES */
+.badge {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.email { background: #1e3a8a; border: 1px solid #3b82f6; }
+.sms { background: #7c2d12; border: 1px solid #ea580c; }
+.whatsapp { background: #064e3b; border: 1px solid #10b981; }
+
